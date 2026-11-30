@@ -17,11 +17,11 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/akbar726/akbar726.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/akbar726/akbar726.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/akbar726/akbar726.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/akbar726/akbar726.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/akbar726/akbar726.github.io/tree/main/labs/lab09-sorting) |
+| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/akbar726/akbar726.github.io/tree/main/AF/lab03-complexity-analysis) |
+| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/akbar726/akbar726.github.io/tree/main/AF/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/akbar726/akbar726.github.io/tree/main/AF/lab06-array-linked-list-recursion) |
+| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/akbar726/akbar726.github.io/tree/main/AF/lab08-searching-hashing) |
+| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/akbar726/akbar726.github.io/tree/main/AF/lab09-sorting) |
 
 > Delete the rows of labs you did not do, and edit "What I built" in your own words.
 
